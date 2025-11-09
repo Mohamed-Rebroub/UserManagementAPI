@@ -1,0 +1,15 @@
+# Visual Studio temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.csproj.user
+*.dbmdl
+*.log
+
+# Rider
+.idea/
+
+# Others
+*.DS_Store
